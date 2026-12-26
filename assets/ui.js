@@ -128,7 +128,7 @@
       '<footer class="footer">' +
       '<div class="footer-brand"><img src="' + LOGO + '" alt="ClownClient"/><span class="pix grad-text" style="font-size:.95rem">CLOWNCLIENT</span></div>' +
       '<div class="footer-links">' + footLinks +
-      '<a href="https://discord.gg/wcNEvtkjWV" target="_blank" rel="noopener">' + ic("discord") + "Discord</a>" +
+      '<a href="https://discord.gg/w7TVxxHhfX" target="_blank" rel="noopener">' + ic("discord") + "Discord</a>" +
       '<a href="https://www.youtube.com/" target="_blank" rel="noopener">' + ic("youtube") + "YouTube</a>" +
       '<a href="https://github.com/revengopb" target="_blank" rel="noopener">' + ic("github") + "GitHub</a></div>" +
       "<small>© 2026 ClownClient Team. All Rights Reserved. ClownClient is free &amp; open-source under GNU GPLv3.</small>" +

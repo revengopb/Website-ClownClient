@@ -9,9 +9,9 @@
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/revengopb/ClownClient-v1/main/app/src/main/res/drawable/clown_splash.jpg",
+      "src": "https://raw.githubusercontent.com/revengopb/ClownClient-v1/main/app/src/main/res/drawable-nodpi/clownclient_icon.webp",
       "sizes": "512x512",
-      "type": "image/jpeg"
+      "type": "image/webp"
     }
   ]
 }

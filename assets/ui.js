@@ -71,7 +71,6 @@
     { id:"download", label:"Download", href:"/download/",  icon:"download" },
     { id:"features", label:"Features", href:"/features/",  icon:"star" },
     { id:"tools",    label:"Tools",    href:"/tools/",     icon:"wrench" },
-    { id:"videos",   label:"Videos",   href:"/videos/",    icon:"play" },
     { id:"team",     label:"Team",     href:"/team/",      icon:"users" },
     { id:"notice",   label:"Legal",    href:"/notice/",    icon:"shield" },
     { id:"help",     label:"Help",     href:"/help/",      icon:"help" }

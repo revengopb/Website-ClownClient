@@ -64,7 +64,7 @@
   }
   window.csIcon = ic;
 
-  var LOGO = "https://raw.githubusercontent.com/revengopb/ClownClient-v1/main/app/src/main/res/drawable/clown_splash.jpg";
+  var LOGO = "https://cdn.discordapp.com/icons/1576488003591995513/731663a5a5b99da097bcf42470effe5a.webp?size=2048";
 
   var PAGES = [
     { id:"home",     label:"Home",     href:"/",           icon:"home" },

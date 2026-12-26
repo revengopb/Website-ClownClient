@@ -9,12 +9,12 @@
   --bg-2:      #0a0718;
   --ink:       #f4f3ff;
   --ink-dim:   #9d98c4;
-  --violet:    #8b5cf6;
+  --violet: #087cf0;
   --cyan:      #22d3ee;
   --green:     #34d399;
   --yellow:    #fbbf24;
   --pink:      #f472b6;
-  --grad-main: linear-gradient(120deg,#8b5cf6 0%,#22d3ee 60%,#34d399 120%);
+  --grad-main: linear-gradient(120deg,#087cf0 0%,#22d3ee 60%,#38bdf8 120%);
   --glass-bg:     linear-gradient(140deg, rgba(255,255,255,.075), rgba(255,255,255,.02));
   --glass-brd:    1px solid rgba(255,255,255,.1);
   --glass-shadow: 0 16px 44px -20px rgba(0,0,0,.8);
@@ -47,7 +47,7 @@ svg{ flex-shrink:0; }
 
 ::-webkit-scrollbar{ width:8px; }
 ::-webkit-scrollbar-track{ background:var(--bg); }
-::-webkit-scrollbar-thumb{ background:linear-gradient(#8b5cf6,#22d3ee); border-radius:99px; }
+::-webkit-scrollbar-thumb{ background:linear-gradient(#087cf0,#22d3ee); border-radius:99px; }
 
 /* scroll progress */
 .progress{ position:fixed; top:0; left:0; right:0; height:3px; z-index:130;

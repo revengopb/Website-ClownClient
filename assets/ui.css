@@ -590,13 +590,6 @@ a.card, .card.link{ cursor:pointer; }
 }
 .toast .ic{ width:16px; height:16px; color:var(--green); }
 .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
-
-.ad-slot{ margin:24px auto; max-width:760px; text-align:center; }
-.ad-slot .ad-label{ font-size:.6rem; letter-spacing:2px; color:var(--ink-dim); opacity:.55;
-  text-transform:uppercase; margin-bottom:7px; font-family:var(--font-pix);
-  display:inline-flex; align-items:center; gap:6px; }
-.ad-slot .ad-label .ic{ width:12px; height:12px; }
-
 /* ============================================================
    MOBILE PERF — kill expensive blur, keep cheap animation
    ============================================================ */

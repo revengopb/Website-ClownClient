@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Direct Sitemaps for Google & Bing Indexing
-Sitemap: https://craftstudioteam.github.io/sitemap.xml
+Sitemap: https://clownclient.dpdns.org/sitemap.xml

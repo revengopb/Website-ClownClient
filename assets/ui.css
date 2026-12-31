@@ -616,3 +616,23 @@ a.card, .card.link{ cursor:pointer; }
   .reveal{ opacity:1; transform:none; }
   .spark{ display:none; }
 }
+
+
+/* FlashClient logo aspect-ratio fix */
+.nav-brand img,
+.footer-brand img{
+  display:block;
+  width:32px;
+  height:32px;
+  aspect-ratio:1 / 1;
+  object-fit:contain;
+  object-position:center;
+  flex:0 0 32px;
+  background:#0a0718;
+  overflow:hidden;
+}
+.footer-brand img{
+  width:38px;
+  height:38px;
+  flex-basis:38px;
+}

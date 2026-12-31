@@ -1,6 +1,6 @@
 {
-  "name": "ClownClient",
-  "short_name": "ClownClient",
+  "name": "FlashClient",
+  "short_name": "FlashClient",
   "description": "Minecraft Java Edition launcher for Android",
   "start_url": "/",
   "display": "standalone",
@@ -9,7 +9,7 @@
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/revengopb/ClownClient-v1/main/app/src/main/res/drawable-nodpi/clownclient_icon.webp",
+      "src": "https://raw.githubusercontent.com/revengopb/FlashClient-v1/main/app/src/main/res/drawable-nodpi/clownclient_icon.webp",
       "sizes": "512x512",
       "type": "image/webp"
     }

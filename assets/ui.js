@@ -64,7 +64,7 @@
   }
   window.csIcon = ic;
 
-  var LOGO = "https://raw.githubusercontent.com/revengopb/FlashClientt/flashclient-access-check/app_pojavlauncher/src/main/res/drawable-nodpi/ic_flashclient_icon.jpg";
+  var LOGO = "/icons/flashclient-santa.jpg";
 
   var PAGES = [
     { id:"home",     label:"Home",     href:"/",           icon:"home" },

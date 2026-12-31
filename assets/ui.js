@@ -1,5 +1,5 @@
 /* ============================================================
-   CLOWNCLIENT — UI engine v2 (vanilla JS, zero deps)
+   FLASHCLIENT — UI engine v2 (vanilla JS, zero deps)
    ============================================================ */
 (function () {
   "use strict";
@@ -64,7 +64,7 @@
   }
   window.csIcon = ic;
 
-  var LOGO = "https://raw.githubusercontent.com/revengopb/ClownClient-v1/main/app/src/main/res/drawable-nodpi/clownclient_icon.webp";
+  var LOGO = "/icons/flashclient-santa.jpg";
 
   var PAGES = [
     { id:"home",     label:"Home",     href:"/",           icon:"home" },
@@ -110,7 +110,7 @@
     var nav =
       '<div class="progress" id="scroll-progress"></div>' +
       '<nav class="nav-top">' +
-      '<a class="nav-brand" href="/"><img src="' + LOGO + '" alt="ClownClient logo"/><span class="pix">CLOWNCLIENT</span></a>' +
+      '<a class="nav-brand" href="/"><img src="' + LOGO + '" alt="FlashClient logo"/><span class="pix">FLASHCLIENT</span></a>' +
       '<div class="nav-links">' + links + "</div>" +
       '<a class="nav-cta" href="/download/">' + ic("download") + "Download</a></nav>";
     document.body.insertAdjacentHTML("afterbegin", nav);
@@ -126,12 +126,12 @@
     var footer =
       '<button class="to-top" id="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-7 7 7-7 7 7"/></svg></button>' +
       '<footer class="footer">' +
-      '<div class="footer-brand"><img src="' + LOGO + '" alt="ClownClient"/><span class="pix grad-text" style="font-size:.95rem">CLOWNCLIENT</span></div>' +
+      '<div class="footer-brand"><img src="' + LOGO + '" alt="FlashClient"/><span class="pix grad-text" style="font-size:.95rem">FLASHCLIENT</span></div>' +
       '<div class="footer-links">' + footLinks +
-      '<a href="https://discord.gg/w7TVxxHhfX" target="_blank" rel="noopener">' + ic("discord") + "Discord</a>" +
+      '<a href="https://discord.gg/9Tr3CB8bE9" target="_blank" rel="noopener">' + ic("discord") + "Discord</a>" +
       '<a href="https://www.youtube.com/" target="_blank" rel="noopener">' + ic("youtube") + "YouTube</a>" +
       '<a href="https://github.com/revengopb" target="_blank" rel="noopener">' + ic("github") + "GitHub</a></div>" +
-      "<small>© 2026 ClownClient Team. All Rights Reserved. ClownClient is free &amp; open-source under GNU GPLv3.</small>" +
+      "<small>© 2026 FlashClient Team. All Rights Reserved. FlashClient is free &amp; open-source under GNU GPLv3.</small>" +
       '<p class="disclaimer">NOT AN OFFICIAL MINECRAFT PRODUCT.<br/>NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>' +
       "</footer>";
     document.body.insertAdjacentHTML("beforeend", footer);
@@ -291,14 +291,14 @@
     els.forEach(function (el) {
       var tag = el.getAttribute("data-gh-count");
       el.textContent = (FALLBACK[tag] || 0).toLocaleString("en-IN");
-      fetch("https://api.github.com/repos/revengopb/ClownClient-v1/releases")
+      fetch("https://api.github.com/repos/revengopb/FlashClient-v1/releases")
         .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
         .then(function (rels) {
           var total = 0;
           rels.forEach(function (rel) { (rel.assets || []).forEach(function (a) { total += a.download_count || 0; }); });
           if (total > 0) {
             var extra = 0;
-            try { extra = parseInt(localStorage.getItem("clownclient_extra_downloads") || "0", 10) || 0; } catch (e) {}
+            try { extra = parseInt(localStorage.getItem("flashclient_extra_downloads") || "0", 10) || 0; } catch (e) {}
             el.textContent = (total + extra).toLocaleString("en-IN");
           }
         }).catch(function () {});
@@ -319,7 +319,7 @@
         overlay.innerHTML =
           '<div style="width:min(960px,100%);border-radius:18px;overflow:hidden;box-shadow:0 40px 100px -20px rgba(0,0,0,.9),0 0 60px -20px rgba(139,92,246,.7);border:1px solid rgba(255,255,255,.15);cursor:default">' +
           '<iframe class="video-frame" src="https://www.youtube-nocookie.com/embed/' + id +
-          '?autoplay=1&modestbranding=1&rel=0" allow="autoplay;encrypted-media;fullscreen" allowfullscreen title="ClownClient video"></iframe></div>';
+          '?autoplay=1&modestbranding=1&rel=0" allow="autoplay;encrypted-media;fullscreen" allowfullscreen title="FlashClient video"></iframe></div>';
         document.body.appendChild(overlay);
         requestAnimationFrame(function () { overlay.style.opacity = "1"; });
         var close = function () { overlay.style.opacity = "0"; setTimeout(function () { overlay.remove(); }, 300); };

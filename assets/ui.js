@@ -128,7 +128,7 @@
       '<footer class="footer">' +
       '<div class="footer-brand"><img src="' + LOGO + '" alt="FlashClient"/><span class="pix grad-text" style="font-size:.95rem">FLASHCLIENT</span></div>' +
       '<div class="footer-links">' + footLinks +
-      '<a href="https://discord.gg/w7TVxxHhfX" target="_blank" rel="noopener">' + ic("discord") + "Discord</a>" +
+      '<a href="https://discord.gg/9Tr3CB8bE9" target="_blank" rel="noopener">' + ic("discord") + "Discord</a>" +
       '<a href="https://www.youtube.com/" target="_blank" rel="noopener">' + ic("youtube") + "YouTube</a>" +
       '<a href="https://github.com/revengopb" target="_blank" rel="noopener">' + ic("github") + "GitHub</a></div>" +
       "<small>© 2026 FlashClient Team. All Rights Reserved. FlashClient is free &amp; open-source under GNU GPLv3.</small>" +
@@ -298,7 +298,7 @@
           rels.forEach(function (rel) { (rel.assets || []).forEach(function (a) { total += a.download_count || 0; }); });
           if (total > 0) {
             var extra = 0;
-            try { extra = parseInt(localStorage.getItem("clownclient_extra_downloads") || "0", 10) || 0; } catch (e) {}
+            try { extra = parseInt(localStorage.getItem("flashclient_extra_downloads") || "0", 10) || 0; } catch (e) {}
             el.textContent = (total + extra).toLocaleString("en-IN");
           }
         }).catch(function () {});

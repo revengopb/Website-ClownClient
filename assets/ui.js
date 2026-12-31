@@ -64,7 +64,7 @@
   }
   window.csIcon = ic;
 
-  var LOGO = "/icons/flashclient-santa.jpg";
+  var LOGO = "/icons/flashclient-santa.jpg?v=2";
 
   var PAGES = [
     { id:"home",     label:"Home",     href:"/",           icon:"home" },
